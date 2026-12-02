@@ -70,13 +70,13 @@ window.PROJECTS = [
     id: 'landing-pages', name: 'Landing Pages', label: 'Design · Tailwind · Tracking', img: 'assets/projects/landing-pages.jpg',
     video: 'assets/videos/landing-pages.mp4', poster: 'assets/videos/landing-pages.jpg',
     title: 'Landing pages for eight countries.',
-    intro: 'Country pathway pages, course pages, eBook sales pages and community sign-ups. Each one has lead forms or payments wired to automation, and the main ones carry GA4 and Meta Pixel tracking.',
+    intro: 'Country pathway pages, course pages, eBook sales pages and community sign-ups. Each one has lead forms or payments wired to automation, and the main ones carry Meta Pixel tracking.',
     meta: [['My role', 'Art direction, build, launch'], ['Timeline', '2025 to 2026'], ['Stack', 'HTML, Tailwind'], ['Shipped', '25+ pages']],
     problem: 'Every country programme needed its own page that converts, and every lead had to reach the CRM without anyone copying it across.',
     built: [
       'Designed and shipped 25+ pages in HTML and Tailwind, mobile-first.',
       'Online checkout on paid pages, and lead forms that send every lead straight to the CRM.',
-      'GA4 and Meta Pixel on the main goocampusevents.com pages, plus Microsoft Clarity on key pages.',
+      'Meta Pixel on the main goocampusevents.com pages, plus Microsoft Clarity on key pages.',
       'Social-preview tags and structured data on the newer pages.',
     ],
     results: [['25+', 'pages designed and shipped'], ['8+', 'countries and programmes'], ['15', 'live today']],
@@ -100,7 +100,7 @@ window.SKILLS = [
   { t: 'Landing pages', c: '#0EA5E9', ic: 'ph-browser', d: 'Pages with payments, lead forms and tracking wired in.' },
 ];
 
-window.TOOLS = ['n8n', 'Airtable', 'Supabase', 'Razorpay', 'Meta Graph API', 'WhatsApp API', 'Claude Code', 'Next.js', 'GA4', 'Figma', 'Telegram bots'];
+window.TOOLS = ['n8n', 'Airtable', 'Supabase', 'Razorpay', 'Meta Graph API', 'WhatsApp API', 'Claude Code', 'Next.js', 'Figma', 'Telegram bots'];
 
 window.STEPS = [
   ['Spec it', 'Before building anything, I sit with the people who will use it and write down who does what, and what must never happen.', 'ph-note-pencil'],
@@ -171,18 +171,18 @@ window.AUTOMATIONS = [
 
 /* Live landing pages shown in the Landing Pages player (first item = the intro video). */
 window.LANDINGS = [
-  { name: 'Medical PG Options', page: 'assets/pages/medical-pg.jpg', host: 'goocampusevents.com', url: 'https://goocampusevents.com/medical-pg-options/', line: 'Career strategy session for doctors.', intro: 'A paid 1:1 career strategy session page for doctors weighing PG options abroad, with online booking.', tags: ['Paid booking', 'GA4 + Pixel'] },
-  { name: 'AMC Pathway eBook', page: 'assets/pages/amc-pathway.jpg', host: 'goocampusevents.com', url: 'https://goocampusevents.com/amc-pathway/', line: 'Australia eBook sales page.', intro: 'Sales page for the Australia AMC Pathway eBook. Payment triggers the eBook Autopilot delivery flow.', tags: ['Auto delivery', 'GA4 + Pixel'] },
-  { name: 'NZ Pathway eBook', page: 'assets/pages/nz-pathway.jpg', host: 'goocampusevents.com', url: 'https://goocampusevents.com/nz-pathway/', line: 'New Zealand eBook sales page.', intro: 'Sales page for the New Zealand pathway handbook, wired to the same automatic delivery.', tags: ['Auto delivery', 'GA4 + Pixel'] },
+  { name: 'Medical PG Options', page: 'assets/pages/medical-pg.jpg', host: 'goocampusevents.com', url: 'https://goocampusevents.com/medical-pg-options/', line: 'Career strategy session for doctors.', intro: 'A paid 1:1 career strategy session page for doctors weighing PG options abroad, with online booking.', tags: ['Paid booking', 'Meta Pixel'] },
+  { name: 'AMC Pathway eBook', page: 'assets/pages/amc-pathway.jpg', host: 'goocampusevents.com', url: 'https://goocampusevents.com/amc-pathway/', line: 'Australia eBook sales page.', intro: 'Sales page for the Australia AMC Pathway eBook. Payment triggers the eBook Autopilot delivery flow.', tags: ['Auto delivery', 'Meta Pixel'] },
+  { name: 'NZ Pathway eBook', page: 'assets/pages/nz-pathway.jpg', host: 'goocampusevents.com', url: 'https://goocampusevents.com/nz-pathway/', line: 'New Zealand eBook sales page.', intro: 'Sales page for the New Zealand pathway handbook, wired to the same automatic delivery.', tags: ['Auto delivery', 'Meta Pixel'] },
   { name: 'Germany PG', page: 'assets/pages/germany-pg.jpg', host: 'GitHub Pages', url: 'https://beast-clone.github.io/germany-pg-landing/', line: 'Step-by-step pathway to Germany.', intro: 'The full journey for doctors moving to Germany, from language training to the licence, laid out step by step.', tags: ['HTML + Tailwind'] },
   { name: 'Gulf PGCP', page: 'assets/pages/gulf-pgcp.jpg', host: 'GitHub Pages', url: 'https://beast-clone.github.io/gulf-pgcp-landing/', line: 'DHA / DOH / SCFHS licensing.', intro: 'Licensing pathway for the Gulf (DHA, DOH, SCFHS) with a services and fee table.', tags: ['HTML + Tailwind'] },
   { name: 'ALS Course', page: 'assets/pages/als-course.jpg', host: 'GitHub Pages', url: 'https://beast-clone.github.io/als-course-landing/', line: 'Advanced Life Support course.', intro: 'Course page for an Advanced Life Support certification.', tags: ['HTML + Tailwind'] },
   { name: 'AMC MCQ Coaching', page: 'assets/pages/amc-mcq.jpg', host: 'GitHub Pages', url: 'https://beast-clone.github.io/goocampus-australia-rebrand/index-v3.html', line: 'Australia AMC MCQ course.', intro: 'Coaching course page for the Australian AMC MCQ exam.', tags: ['HTML + Tailwind'] },
   { name: 'AMC Clinical Prep', page: 'assets/pages/amc-clinical.jpg', host: 'GitHub Pages', url: 'https://beast-clone.github.io/goocampus-australia-rebrand/amc-clinical.html', line: 'AMC clinical exam prep.', intro: 'Preparation course page for the AMC clinical exam.', tags: ['HTML + Tailwind'] },
-  { name: 'MBBS Abroad Community', page: 'assets/pages/mbbs-community.jpg', host: 'goocampusevents.com', url: 'https://goocampusevents.com/mbbs-abroad-community/', line: 'WhatsApp community sign-up.', intro: 'Sign-up page for the MBBS Abroad WhatsApp community.', tags: ['GA4 + Pixel'] },
-  { name: 'NEET PG Community', page: 'assets/pages/neet-pg-community.jpg', host: 'goocampusevents.com', url: 'https://goocampusevents.com/neet-pg-community/', line: 'WhatsApp community sign-up.', intro: 'Sign-up page for the NEET PG WhatsApp community.', tags: ['GA4 + Pixel'] },
-  { name: 'Apollo Fellowship', page: 'assets/pages/apollo.jpg', host: 'goocampusevents.com', url: 'https://goocampusevents.com/apollo-fellowship-programme/', line: 'Fellowship programme + registration.', intro: 'Programme page with a registration form that feeds a Google Sheet.', tags: ['Lead form', 'GA4 + Pixel'] },
-  { name: 'GC Consulting', page: 'assets/pages/gc-consulting.jpg', host: 'goocampusevents.com', url: 'https://goocampusevents.com/gc-consulting/', line: '1:1 career strategy session.', intro: 'Booking page for a 1:1 career strategy session.', tags: ['GA4 + Pixel', 'Clarity'] },
+  { name: 'MBBS Abroad Community', page: 'assets/pages/mbbs-community.jpg', host: 'goocampusevents.com', url: 'https://goocampusevents.com/mbbs-abroad-community/', line: 'WhatsApp community sign-up.', intro: 'Sign-up page for the MBBS Abroad WhatsApp community.', tags: ['Meta Pixel'] },
+  { name: 'NEET PG Community', page: 'assets/pages/neet-pg-community.jpg', host: 'goocampusevents.com', url: 'https://goocampusevents.com/neet-pg-community/', line: 'WhatsApp community sign-up.', intro: 'Sign-up page for the NEET PG WhatsApp community.', tags: ['Meta Pixel'] },
+  { name: 'Apollo Fellowship', page: 'assets/pages/apollo.jpg', host: 'goocampusevents.com', url: 'https://goocampusevents.com/apollo-fellowship-programme/', line: 'Fellowship programme + registration.', intro: 'Programme page with a registration form that feeds a Google Sheet.', tags: ['Lead form', 'Meta Pixel'] },
+  { name: 'GC Consulting', page: 'assets/pages/gc-consulting.jpg', host: 'goocampusevents.com', url: 'https://goocampusevents.com/gc-consulting/', line: '1:1 career strategy session.', intro: 'Booking page for a 1:1 career strategy session.', tags: ['Meta Pixel', 'Clarity'] },
 ];
 
 /* Per-project "let's talk" emails. Every project button opens a message written for THAT project.
