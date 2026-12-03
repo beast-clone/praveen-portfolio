@@ -10,21 +10,21 @@
 <meta property="og:title" content="Praveen.folio | AI & Automation">
 <meta property="og:description" content="Praveen L builds the automations, internal tools and landing pages a marketing team runs on: n8n workflows, WhatsApp and CRM flows, and Marketing OS.">
 <meta property="og:url" content="https://beast-clone.github.io/praveen-portfolio/">
-<meta property="og:image" content="https://beast-clone.github.io/praveen-portfolio/assets/og.jpg?v=202612022208">
+<meta property="og:image" content="https://beast-clone.github.io/praveen-portfolio/assets/og.jpg?v=20261203">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Praveen L: I build the automations, internal tools and landing pages a marketing team runs on.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Praveen.folio | AI & Automation">
 <meta name="twitter:description" content="Praveen L builds the automations, internal tools and landing pages a marketing team runs on: n8n workflows, WhatsApp and CRM flows, and Marketing OS.">
-<meta name="twitter:image" content="https://beast-clone.github.io/praveen-portfolio/assets/og.jpg?v=202612022208">
+<meta name="twitter:image" content="https://beast-clone.github.io/praveen-portfolio/assets/og.jpg?v=20261203">
 <link rel="canonical" href="https://beast-clone.github.io/praveen-portfolio/">
 <!-- /share preview -->
 <meta name="description" content="Praveen L builds n8n automations, WhatsApp and CRM flows, internal tools and landing pages for marketing and sales teams.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@500&family=Inter:wght@400;500;600;700&family=Yellowtail&family=Fragment+Mono&display=swap" rel="stylesheet">
 <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
-<link rel="stylesheet" href="css/style.css?v=202612022208">
+<link rel="stylesheet" href="css/style.css?v=202612032233">
 </head>
 <body data-page="home">
 
@@ -64,7 +64,7 @@
     <div class="lbl"><span class="l">Intro</span><span class="avail"><span class="dots"><i></i><i></i><i></i><i></i><i></i><i></i></span>Based in Bengaluru</span></div>
     <div class="intro sel">
       <a class="btn cvbtn" href="assets/Praveen-L-Resume.pdf" target="_blank" rel="noopener" download>Resume <i class="ph ph-download-simple"></i></a>
-      <div class="photo"><img src="assets/praveen.jpg?v=202612022208" alt="Praveen L"></div>
+      <div class="photo"><img src="assets/praveen.jpg?v=20261203" alt="Praveen L"></div>
       <div class="txt">
         <h1>Hey, I am<br>Praveen L</h1>
         <p>I build the automations, internal tools and landing pages a marketing team runs on. Designer by training, builder by habit.</p>
@@ -94,6 +94,7 @@
   <div class="wrap">
     <div class="sec-head"><span class="tag" data-type="By the numbers"></span><h2 class="h44 rv">A snapshot of my work</h2></div>
     <div class="nums" id="nums"></div>
+    <a class="numproof rv" href="projects.html#all">See the full list of automations <i class="ph ph-arrow-right"></i></a>
   </div>
 </section>
 
@@ -153,9 +154,10 @@
 </section>
 
 <div id="foot"></div>
+<div class="lightbox" id="lb"><img alt=""></div>
 
-<script src="js/data.js?v=202612022208"></script>
-<script src="js/cards.js?v=202612022208"></script>
+<script src="js/data.js?v=202612032233"></script>
+<script src="js/cards.js?v=202612032233"></script>
 <script>
   const pad = n => String(n).padStart(2, '0');
   document.getElementById('nums').innerHTML = STATS.map(([v, l, r], i) => `
@@ -172,18 +174,20 @@
   const POS = [[0, 0, -2, -3], [240, 14, 3, 2], [480, -6, -3, -2], [720, 18, 4, 3]];
   document.getElementById('fan').innerHTML = SKILLS.map((s, i) => `
     <div class="scard${s.dark ? '' : ' lt'}" data-r="${POS[i][2]}" style="left:${POS[i][0]}px;top:${POS[i][1]}px;background:${s.c};--r2:${POS[i][3]}deg">
-      <i class="ph-fill ${s.ic}"></i><div><h3>${s.t}</h3><p>${s.d}</p></div></div>`).join('');
+      <i class="ph-fill ${s.ic}"></i><div><h3>${s.t}</h3><p>${s.d}</p>${s.proof ? `<a class="sproof" href="${s.proof}">See the proof <i class="ph ph-arrow-right"></i></a>` : ''}</div></div>`).join('');
   document.getElementById('stack').innerHTML = STACK.map(([slug, name]) =>
     `<span class="tool"><img src="https://cdn.simpleicons.org/${slug}/000000" alt="" loading="lazy"><span class="tip">${name}</span></span>`).join('');
   document.getElementById('sklist').innerHTML = SKILL_LIST.map(([t, ic], i) =>
     `<div class="sk rv" style="--d:${i * .05}s"><span class="ic"><i class="ph-fill ${ic}"></i></span><span>${t}</span></div>`).join('');
-  document.getElementById('steps').innerHTML = STEPS.map(([t, d, ic], i) => `
-    <div class="step sel" style="--i:${i};--tilt:${i % 2 ? -4 : 4}deg"><div class="top"><span class="ic"><i class="ph ${ic}"></i></span><span class="no">Step ${pad(i + 1)}</span></div><h3>${t}</h3><p>${d}</p></div>`).join('');
+  document.getElementById('steps').innerHTML = STEPS.map(([t, d, ic, proof], i) => `
+    <div class="step sel" style="--i:${i};--tilt:${i % 2 ? -4 : 4}deg"><div class="top"><span class="ic"><i class="ph ${ic}"></i></span><span class="no">Step ${pad(i + 1)}</span></div><h3>${t}</h3><p>${d}</p>${proof ? `<div class="sproofs">${proof.map(([l, u, kind]) => kind === 'img'
+      ? `<button class="wfchip" type="button" data-wf="${u}"${u.includes('/workflows/') ? '' : ' data-fit'}><i class="ph ph-image"></i>${l}</button>`
+      : `<a class="wfchip" href="${u}"><i class="ph ph-list-checks"></i>${l}</a>`).join('')}</div>` : ''}</div>`).join('');
   document.getElementById('faq').innerHTML = FAQ.map(([q, a], i) => `
     <div class="qa sel rv${i === 0 ? ' open' : ''}"><button aria-expanded="${i === 0}"><span class="n">${pad(i + 1)}</span><span class="q">${q}</span><span class="pm"></span></button>
     <div class="a"><div><p>${a}</p></div></div></div>`).join('');
 </script>
 <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-<script src="js/main.js?v=202612022208"></script>
+<script src="js/main.js?v=202612032233"></script>
 </body>
 </html>

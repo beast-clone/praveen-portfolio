@@ -6,7 +6,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@500&family=Inter:wght@400;500;600;700&family=Yellowtail&family=Fragment+Mono&display=swap" rel="stylesheet">
 <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
-<link rel="stylesheet" href="css/style.css?v=202612022208">
+<link rel="stylesheet" href="css/style.css?v=202612032233">
 <title>Projects | Praveen L</title>
 <!-- share preview -->
 <meta property="og:type" content="website">
@@ -14,14 +14,14 @@
 <meta property="og:title" content="Projects | Praveen.folio">
 <meta property="og:description" content="Automations, the Marketing OS app and live landing pages built by Praveen L.">
 <meta property="og:url" content="https://beast-clone.github.io/praveen-portfolio/projects.html">
-<meta property="og:image" content="https://beast-clone.github.io/praveen-portfolio/assets/og.jpg?v=202612022208">
+<meta property="og:image" content="https://beast-clone.github.io/praveen-portfolio/assets/og.jpg?v=20261203">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Praveen L: I build the automations, internal tools and landing pages a marketing team runs on.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Projects | Praveen.folio">
 <meta name="twitter:description" content="Automations, the Marketing OS app and live landing pages built by Praveen L.">
-<meta name="twitter:image" content="https://beast-clone.github.io/praveen-portfolio/assets/og.jpg?v=202612022208">
+<meta name="twitter:image" content="https://beast-clone.github.io/praveen-portfolio/assets/og.jpg?v=20261203">
 <link rel="canonical" href="https://beast-clone.github.io/praveen-portfolio/projects.html">
 <!-- /share preview -->
 <meta name="description" content="Automations, internal tools and landing pages built by Praveen L.">
@@ -37,11 +37,29 @@
 <section class="work" style="padding-top:20px">
   <div class="wrap"><div class="plist" id="plist"></div></div>
 </section>
+<section class="allauto" id="all">
+  <div class="wrap">
+    <div class="sec-head" style="margin-bottom:0">
+      <span class="tag" data-type="Full list"></span>
+      <h2 class="h44 rv">Everything I've automated</h2>
+      <p class="sub2 rv" style="--d:.1s">Every system below runs in production in n8n. Items marked "Workflow" open the real workflow screenshot.</p>
+    </div>
+    <div class="agroups" id="agroups"></div>
+  </div>
+</section>
 <div id="foot"></div>
-<script src="js/data.js?v=202612022208"></script>
-<script src="js/cards.js?v=202612022208"></script>
-<script>document.getElementById('plist').innerHTML = PROJECTS.map(projectCard).join(''); wireCardVideos();</script>
+<div class="lightbox" id="lb"><img alt=""></div>
+<script src="js/data.js?v=202612032233"></script>
+<script src="js/cards.js?v=202612032233"></script>
+<script>
+  document.getElementById('plist').innerHTML = PROJECTS.map(projectCard).join(''); wireCardVideos();
+  document.getElementById('agroups').innerHTML = ALL_AUTOMATIONS.map((g, k) => `
+    <div class="agrp sel rv" style="--d:0s;--c:${g.c}">
+      <div class="agrp-h"><span class="ic" style="background:${g.c}"><i class="ph-fill ${g.ic}"></i></span><div><h3>${g.t}</h3><small>${g.items.length} automation${g.items.length > 1 ? 's' : ''}</small></div></div>
+      <ul>${g.items.map(([t, wf]) => `<li>${t}${wf ? `<button class="wfchip" type="button" data-wf="${wf}"><i class="ph ph-flow-arrow"></i>Workflow</button>` : ''}</li>`).join('')}</ul>
+    </div>`).join('');
+</script>
 <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-<script src="js/main.js?v=202612022208"></script>
+<script src="js/main.js?v=202612032233"></script>
 </body>
 </html>

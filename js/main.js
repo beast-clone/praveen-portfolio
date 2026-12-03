@@ -165,9 +165,13 @@
   /* ---------- lightbox ---------- */
   const lb = $('#lb');
   if (lb) {
+    /* Workflow screenshots are very wide: show them at real size and let the viewer scroll sideways. */
+    const open = (src, wide) => { lb.querySelector('img').src = src; lb.classList.toggle('wide', !!wide); lb.classList.add('on'); lb.scrollLeft = 0; };
     document.addEventListener('click', e => {
-      const im = e.target.closest('.dgal img, .dhero img, .fimg img');
-      if (im) { lb.querySelector('img').src = im.src; lb.classList.add('on'); }
+      const wf = e.target.closest('[data-wf]');
+      if (wf) { open(wf.dataset.wf, !('fit' in wf.dataset)); return; }
+      const im = e.target.closest('.dgal img, .dhero img, .fimg img, .wflow img');
+      if (im) open(im.src, !!im.closest('.wflow'));
       else if (e.target.closest('#lb')) lb.classList.remove('on');
     });
     addEventListener('keydown', e => e.key === 'Escape' && lb.classList.remove('on'));

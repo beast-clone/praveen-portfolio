@@ -29,6 +29,7 @@ window.PROJECTS = [
     results: [['2 min', 'from new lead to counsellor'], ['20+', 'lead sources in one pipeline'], ['0', 'manual copy-paste']],
     role: 'I mapped the process with the sales team, designed the flow and built it in n8n. Claude helped write the Code nodes. Who is in the rotation is a checkbox the manager controls, not code.',
     live: null,
+    workflow: 'assets/workflows/lead-engine-workflow.jpg',
     gallery: ['assets/projects/hero-pipeline.jpg'],
   },
   {
@@ -46,6 +47,7 @@ window.PROJECTS = [
     results: [['9', 'country eBooks on autopilot'], ['107', 'Australia + NZ sales in Oct 2026'], ['24/7', 'delivery, no human step']],
     role: 'I planned the flow, set up 7 Razorpay payment pages and 21 approved WhatsApp templates, then built and tested the workflows in n8n.',
     live: 'https://goocampusevents.com/amc-pathway/',
+    workflow: 'assets/workflows/ebook-autopilot-workflow.jpg',
     gallery: ['assets/shots/amc-pathway.jpg', 'assets/pages/nz-pathway.jpg'],
   },
   {
@@ -94,18 +96,18 @@ window.STATS = [
 ];
 
 window.SKILLS = [
-  { t: 'Workflow automation', c: '#EA4B71', ic: 'ph-flow-arrow', d: 'n8n workflows with webhooks, APIs, retries and error alerts.' },
-  { t: 'WhatsApp & CRM flows', c: '#25D366', dark: true, ic: 'ph-whatsapp-logo', d: 'Lead routing, templates and follow-ups in Airtable and WhatsApp.' },
-  { t: 'AI-powered internal tools', c: '#D97757', ic: 'ph-robot', d: 'Apps and dashboards my team runs its day in, built with AI.' },
-  { t: 'Landing pages', c: '#0EA5E9', ic: 'ph-browser', d: 'Pages with payments, lead forms and tracking wired in.' },
+  { t: 'Workflow automation', c: '#EA4B71', ic: 'ph-flow-arrow', d: 'n8n workflows with webhooks, APIs, retries and error alerts.', proof: 'projects.html#all' },
+  { t: 'WhatsApp & CRM flows', c: '#25D366', dark: true, ic: 'ph-whatsapp-logo', d: 'Lead routing, templates and follow-ups in Airtable and WhatsApp.', proof: 'project.html?p=lead-engine' },
+  { t: 'AI-powered internal tools', c: '#D97757', ic: 'ph-robot', d: 'Apps and dashboards my team runs its day in, built with AI.', proof: 'marketing-os.html' },
+  { t: 'Landing pages', c: '#0EA5E9', ic: 'ph-browser', d: 'Pages with payments, lead forms and tracking wired in.', proof: 'project.html?p=landing-pages' },
 ];
 
 window.TOOLS = ['n8n', 'Airtable', 'Supabase', 'Razorpay', 'Meta Graph API', 'WhatsApp API', 'Claude Code', 'Next.js', 'Figma', 'Telegram bots'];
 
 window.STEPS = [
   ['Spec it', 'Before building anything, I sit with the people who will use it and write down who does what, and what must never happen.', 'ph-note-pencil'],
-  ['Build it', 'n8n workflows, integrations and pages, connected through APIs and webhooks. I build the workflows myself and direct Claude Code for app code.', 'ph-flow-arrow'],
-  ['Test it', 'Against live data, not demos. Every flow gets error alerts, and the important ones get a daily health check.', 'ph-check-square-offset'],
+  ['Build it', 'n8n workflows, integrations and pages, connected through APIs and webhooks. I build the workflows myself and direct Claude Code for app code.', 'ph-flow-arrow', [['All automations', 'projects.html#all']]],
+  ['Test it', 'Against live data, not demos. Every flow gets error alerts, and the important ones get a daily health check.', 'ph-check-square-offset', [['Error alerts', 'assets/workflows/error-handling-workflow.jpg', 'img'], ['Health check', 'assets/mos/13-diagnostics.jpg', 'img']]],
   ['Hand it over', 'A plain-English guide, a short walkthrough, and switches the team can flip without me, like who is in the lead rotation.', 'ph-users-three'],
 ];
 
@@ -151,12 +153,12 @@ window.AUTOMATIONS = [
     line: 'Payment → guide on WhatsApp in seconds, 24/7.',
     intro: 'Doctors buy country pathway guides at any hour. The flow verifies the Razorpay payment, shares a view-only guide, emails and WhatsApps the buyer and alerts the team, with no one touching it.',
     stats: [['9', 'country eBooks on autopilot'], ['107', 'Australia + NZ sales in Oct 2026'], ['24/7', 'delivery, no human step']],
-    video: 'assets/videos/ebook-autopilot.mp4', poster: 'assets/videos/ebook-autopilot.jpg' },
+    video: 'assets/videos/ebook-autopilot.mp4', poster: 'assets/videos/ebook-autopilot.jpg', workflow: 'assets/workflows/ebook-autopilot-workflow.jpg' },
   { name: 'AI Counsellor', dur: '0:22', label: 'Instagram · RAG · n8n', title: 'Every Instagram comment becomes a lead.',
     line: 'Comment → auto-reply → AI answers the DM → lead saved.',
     intro: 'A comment like "Fees?" gets an automatic reply and a DM. The AI answers from a knowledge base of real answers, asks for a number, and the lead lands in the sheet on its own.',
     stats: [['24/7', 'answers DMs'], ['RAG', 'knowledge base of real answers'], ['0', 'manual copy-paste']],
-    video: 'assets/videos/ai-counsellor.mp4', poster: 'assets/videos/ai-counsellor.jpg' },
+    video: 'assets/videos/ai-counsellor.mp4', poster: 'assets/videos/ai-counsellor.jpg', workflow: 'assets/workflows/ai-counsellor-workflow.jpg' },
   { name: 'WhatsApp Scheduler', dur: '0:22', label: 'WhatsApp · Scheduling', title: 'Schedule WhatsApp from any number. No monthly fee.',
     line: 'Replaced a $50/month tool. Any number of WhatsApp numbers.',
     intro: 'We paid about $50 a month for a tool just to schedule WhatsApp messages. I replaced it with our own: link as many WhatsApp numbers as we need, then schedule messages, polls and status posts to groups and contacts from one dashboard.',
@@ -166,7 +168,7 @@ window.AUTOMATIONS = [
     line: 'Recording → transcript → AI summary, 33× cheaper.',
     intro: 'Every 10 minutes, new call recordings are transcribed and summarised into key points and next steps in Airtable. Moving transcription to Whisper via OpenRouter made it about 33× cheaper.',
     stats: [['33×', 'cheaper transcription'], ['₹0.50', 'per 30-minute call'], ['10 min', 'from call to summary']],
-    video: 'assets/videos/call-summary.mp4', poster: 'assets/videos/call-summary.jpg' },
+    video: 'assets/videos/call-summary.mp4', poster: 'assets/videos/call-summary.jpg', workflow: 'assets/workflows/call-summary-workflow.jpg' },
 ];
 
 /* Live landing pages shown in the Landing Pages player (first item = the intro video). */
@@ -206,3 +208,49 @@ window.askMail = (name, page) => {
   return 'mailto:' + window.ME.email + '?subject=' + e(subject) + '&body=' + e(['Hi Praveen,', '', line, ''].concat(close).join(NL));
 };
 window.askLabel = (name, page) => (window.ASK[name] && window.ASK[name][2]) || (page ? 'Ask about this page' : 'Request a live demo');
+
+/* Full list of automations, grouped. Shown on the Projects page.
+   An item is [text, workflow screenshot (optional)]. */
+window.ALL_AUTOMATIONS = [
+  { t: 'Lead capture & routing', ic: 'ph-funnel', c: '#039754', items: [
+    ['One webhook for every Meta lead form, so each lead reaches the CRM and new campaigns need no setup'],
+    ['Lead capture for walk-ins at 6 city offices'],
+    ['Instagram comment → auto-reply → DM → lead saved, with an AI agent answering questions', 'assets/workflows/ai-counsellor-workflow.jpg'],
+    ['AI Instagram DM counsellor that uses a knowledge base and remembers each sender'],
+    ['Landing-page registrations with WhatsApp number verification'],
+    ['Round-robin assignment every 2 minutes, plus a Telegram alert to the counsellor', 'assets/workflows/lead-engine-workflow.jpg'],
+    ['Nightly summary for each counsellor and the manager'],
+    ['Two-way sync between Google Sheets and the Airtable CRM, including backfills'],
+  ] },
+  { t: 'WhatsApp & email campaigns', ic: 'ph-whatsapp-logo', c: '#25D366', items: [
+    ['Webinar and batch funnels: register link, reminders, personal Zoom links'],
+    ['Bulk sends with rate limits, sending-hour windows and opt-out checks'],
+    ['Lead segmentation that sends the matching WhatsApp template and email'],
+    ['WhatsApp template submission through the Meta API'],
+    ['Webinar email sender with one-click unsubscribe'],
+    ['WhatsApp inbox (receive and reply) inside the internal dashboard'],
+    ['Self-hosted WhatsApp scheduler that replaced a $50/month tool'],
+  ] },
+  { t: 'Payments & delivery', ic: 'ph-credit-card', c: '#3B5BDB', items: [
+    ['eBook sales and delivery for 9 countries: Razorpay payment check → Drive access → email → WhatsApp → team alert', 'assets/workflows/ebook-autopilot-workflow.jpg'],
+    ['Failed payments trigger a retry link automatically'],
+  ] },
+  { t: 'Content & publishing', ic: 'ph-paper-plane-tilt', c: '#D97757', items: [
+    ['Instagram and Facebook publisher fed from the content calendar'],
+    ['LinkedIn publisher and YouTube scheduler (Shorts and long-form)'],
+    ['A "Publish now" button, a watchdog for stuck posts and a weekly media cleanup'],
+    ['Post kits to Slack, publish alerts on Telegram, and a daily comment digest'],
+  ] },
+  { t: 'Monitoring & intelligence', ic: 'ph-binoculars', c: '#8427DE', items: [
+    ['Exam and counselling notice watchers that alert the team on Slack and email'],
+    ['Hourly competitor watch'],
+    ['Checks of how the brand shows up in AI search answers'],
+    ['Daily diagnostics, security checks and metrics snapshots for the dashboard'],
+    ['Daily end-to-end health check of a live quiz website'],
+    ['One shared error-handling workflow that all workflows report failures to'],
+  ] },
+  { t: 'AI & operations', ic: 'ph-robot', c: '#E5484D', items: [
+    ['Call recording → transcription → AI summary in the CRM, about 33× cheaper than before', 'assets/workflows/call-summary-workflow.jpg'],
+    ['Doctor outreach: morning lead search, reply checks, sending, and a 6 PM report'],
+  ] },
+];
