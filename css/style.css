@@ -628,9 +628,15 @@ section{position:relative}
 /* Proof links: numbers, skill cards, how-I-work steps */
 .numproof{display:flex;width:max-content;align-items:center;gap:8px;margin:28px auto 0;font-size:15px;font-weight:500;color:#111;border-bottom:1px solid currentColor;padding-bottom:2px}
 .numproof:hover{opacity:.7}
-.scard .sproof{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:13px;font-weight:600;color:inherit;border-bottom:1px solid currentColor;padding-bottom:1px}
+.scard .sproof{display:inline-flex;align-items:center;gap:6px;margin-top:16px;padding:6px 14px;border:1.5px solid currentColor;border-radius:99px;font-size:13px;font-weight:600;line-height:1;color:#111;text-decoration:none;transition:background .2s,color .2s}
+.scard.lt .sproof{color:#fff}
+.scard .sproof i{font-size:14px;color:inherit;filter:none}
+.scard .sproof:hover{background:#111;color:#fff;border-color:#111}
+.scard.lt .sproof:hover{background:#fff;color:#111;border-color:#fff}
 .step .sproofs{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .step .wfchip,.numproof{text-decoration:none}
 .step .wfchip{white-space:nowrap;display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border:1px solid var(--line);border-radius:99px;background:#f6f6f4;font:500 12px/1.4 inherit;color:#111;cursor:pointer}
 .step .wfchip:hover{background:#111;color:#fff}
 .allauto{scroll-margin-top:40px}
+/* Fan cards overlap ~40px on the right: keep each card's text inside its visible part */
+@media (min-width:769px){.scard:not(:last-child)>div{padding-right:40px}}

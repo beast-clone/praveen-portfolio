@@ -106,8 +106,8 @@ window.TOOLS = ['n8n', 'Airtable', 'Supabase', 'Razorpay', 'Meta Graph API', 'Wh
 
 window.STEPS = [
   ['Spec it', 'Before building anything, I sit with the people who will use it and write down who does what, and what must never happen.', 'ph-note-pencil'],
-  ['Build it', 'n8n workflows, integrations and pages, connected through APIs and webhooks. I build the workflows myself and direct Claude Code for app code.', 'ph-flow-arrow', [['All automations', 'projects.html#all']]],
-  ['Test it', 'Against live data, not demos. Every flow gets error alerts, and the important ones get a daily health check.', 'ph-check-square-offset', [['Error alerts', 'assets/workflows/error-handling-workflow.jpg', 'img'], ['Health check', 'assets/mos/13-diagnostics.jpg', 'img']]],
+  ['Build it', 'n8n workflows, integrations and pages, connected through APIs and webhooks. I build the workflows myself and direct Claude Code for app code.', 'ph-flow-arrow'],
+  ['Test it', 'Against live data, not demos. Every flow gets error alerts, and the important ones get a daily health check.', 'ph-check-square-offset'],
   ['Hand it over', 'A plain-English guide, a short walkthrough, and switches the team can flip without me, like who is in the lead rotation.', 'ph-users-three'],
 ];
 
@@ -247,7 +247,7 @@ window.ALL_AUTOMATIONS = [
     ['Checks of how the brand shows up in AI search answers'],
     ['Daily diagnostics, security checks and metrics snapshots for the dashboard'],
     ['Daily end-to-end health check of a live quiz website'],
-    ['One shared error-handling workflow that all workflows report failures to'],
+    ['One shared error-handling workflow that all workflows report failures to', 'assets/workflows/error-handling-workflow.jpg', 'fit'],
   ] },
   { t: 'AI & operations', ic: 'ph-robot', c: '#E5484D', items: [
     ['Call recording → transcription → AI summary in the CRM, about 33× cheaper than before', 'assets/workflows/call-summary-workflow.jpg'],

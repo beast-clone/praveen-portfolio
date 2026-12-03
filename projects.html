@@ -6,7 +6,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@500&family=Inter:wght@400;500;600;700&family=Yellowtail&family=Fragment+Mono&display=swap" rel="stylesheet">
 <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
-<link rel="stylesheet" href="css/style.css?v=202612032233">
+<link rel="stylesheet" href="css/style.css?v=202612032247">
 <title>Projects | Praveen L</title>
 <!-- share preview -->
 <meta property="og:type" content="website">
@@ -49,17 +49,17 @@
 </section>
 <div id="foot"></div>
 <div class="lightbox" id="lb"><img alt=""></div>
-<script src="js/data.js?v=202612032233"></script>
-<script src="js/cards.js?v=202612032233"></script>
+<script src="js/data.js?v=202612032247"></script>
+<script src="js/cards.js?v=202612032247"></script>
 <script>
   document.getElementById('plist').innerHTML = PROJECTS.map(projectCard).join(''); wireCardVideos();
   document.getElementById('agroups').innerHTML = ALL_AUTOMATIONS.map((g, k) => `
     <div class="agrp sel rv" style="--d:0s;--c:${g.c}">
       <div class="agrp-h"><span class="ic" style="background:${g.c}"><i class="ph-fill ${g.ic}"></i></span><div><h3>${g.t}</h3><small>${g.items.length} automation${g.items.length > 1 ? 's' : ''}</small></div></div>
-      <ul>${g.items.map(([t, wf]) => `<li>${t}${wf ? `<button class="wfchip" type="button" data-wf="${wf}"><i class="ph ph-flow-arrow"></i>Workflow</button>` : ''}</li>`).join('')}</ul>
+      <ul>${g.items.map(([t, wf, fit]) => `<li>${t}${wf ? `<button class="wfchip" type="button" data-wf="${wf}"${fit ? " data-fit" : ""}><i class="ph ph-flow-arrow"></i>Workflow</button>` : ''}</li>`).join('')}</ul>
     </div>`).join('');
 </script>
 <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-<script src="js/main.js?v=202612032233"></script>
+<script src="js/main.js?v=202612032247"></script>
 </body>
 </html>
